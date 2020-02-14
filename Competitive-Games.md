@@ -24,6 +24,7 @@ They require skill rather than levelling up and grinding to get better stuff.
 * [Brawlhalla](https://store.steampowered.com/app/291550/Brawlhalla/)
 * [Alien Swarm: Reactive Drop](https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/)
 * [Total War Battles: Kingdom](https://store.steampowered.com/app/300080/Total_War_Battles_KINGDOM/?l=german)
+* [Swing Dunk Beta](https://store.steampowered.com/app/798930/Swing_Dunk_Beta/)
 
 ## Have at least a few of us
 * [Rocket League](https://store.steampowered.com/app/252950/Rocket_League/)
