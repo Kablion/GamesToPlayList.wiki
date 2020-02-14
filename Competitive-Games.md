@@ -23,6 +23,7 @@ They require skill rather than levelling up and grinding to get better stuff.
 * [World Of Warplanes](https://worldofwarplanes.eu/de/)
 * [Brawlhalla](https://store.steampowered.com/app/291550/Brawlhalla/)
 * [Alien Swarm: Reactive Drop](https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/)
+* [Total War Battles: Kingdom](https://store.steampowered.com/app/300080/Total_War_Battles_KINGDOM/?l=german)
 
 ## Have at least a few of us
 * [Rocket League](https://store.steampowered.com/app/252950/Rocket_League/)
