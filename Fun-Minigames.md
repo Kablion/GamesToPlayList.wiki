@@ -4,6 +4,7 @@ Also mostly they are multiplayer but non-public multiplayer. So you can only pla
 # Games
 ## Free To Play
 * [Calamari Clash](https://store.steampowered.com/app/1205150/Calamari_Clash/)
+* [Hide and Shriek](https://store.steampowered.com/app/480430/Hide_and_Shriek/)
 
 ## At least a few of us have the game
 * [Payday 2](https://store.steampowered.com/app/218620/PAYDAY_2/)
