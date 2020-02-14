@@ -28,6 +28,7 @@ They require skill rather than levelling up and grinding to get better stuff.
 * [Total War Battles: Kingdom](https://store.steampowered.com/app/300080/Total_War_Battles_KINGDOM/?l=german)
 * [Swing Dunk Beta](https://store.steampowered.com/app/798930/Swing_Dunk_Beta/)
 * [Go All Out](https://store.steampowered.com/app/1150040/Go_All_Out_Free_To_Play/)
+* [Star Conflict](https://store.steampowered.com/app/212070/Star_Conflict/)
 
 ## Have at least a few of us
 * [Rocket League](https://store.steampowered.com/app/252950/Rocket_League/)
