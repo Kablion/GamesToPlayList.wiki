@@ -1,0 +1,29 @@
+Those are games you can play as a team or against each other. 
+They require skill rather than levelling up and grinding to get better stuff.
+
+# Games
+## Free To Play
+### Shooter
+* [Black Squad](https://store.steampowered.com/app/550650/Black_Squad/)
+* [Quake Champions](https://store.steampowered.com/app/611500/Quake_Champions/)
+* [Splitgate Arena Warfare](https://store.steampowered.com/app/677620/Splitgate_Arena_Warfare/)
+* [Brink](https://store.steampowered.com/app/22350/BRINK/)
+* [Quantum League](https://store.steampowered.com/app/651150/Quantum_League/)(not out yet)
+### Other Gameplay
+* [Roller Champions](https://roller-champions.ubisoft.com/game/de-de/)
+* [Battlerite](https://store.steampowered.com/app/504370/Battlerite/)
+* [KurtzPel](https://store.steampowered.com/app/844870/KurtzPel/)
+* [World Of Warplanes](https://worldofwarplanes.eu/de/)
+* [Heavy Metal Machines](https://store.steampowered.com/app/331360/Heavy_Metal_Machines/)
+
+## Have at least a few of us
+* [Rocket League](https://store.steampowered.com/app/252950/Rocket_League/)
+* [Rainbow Six Siege](https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/)
+* [Disc Jam](https://store.steampowered.com/app/415880/Disc_Jam/)
+* [Laser League](https://store.steampowered.com/app/570460/Laser_League/)
+
+## Cheap
+* [Muffled Warfare](https://store.steampowered.com/app/545180/Muffled_Warfare__Echolocation_Shooter/)
+
+## Expensive
+* [Street Fighter V](https://store.steampowered.com/app/310950/Street_Fighter_V/)
