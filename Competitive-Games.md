@@ -19,6 +19,7 @@ They require skill rather than levelling up and grinding to get better stuff.
 ### Other Gameplay
 * [Roller Champions](https://roller-champions.ubisoft.com/game/de-de/)
 * [KurtzPel](https://store.steampowered.com/app/844870/KurtzPel/)
+* [Robocraft](https://store.steampowered.com/app/301520/Robocraft/)
 * [World Of Warplanes](https://worldofwarplanes.eu/de/)
 * [Brawlhalla](https://store.steampowered.com/app/291550/Brawlhalla/)
 * [Alien Swarm: Reactive Drop](https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/)
