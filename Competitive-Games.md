@@ -13,11 +13,11 @@ They require skill rather than levelling up and grinding to get better stuff.
 ### Moba Like
 * [Awesomenauts](https://store.steampowered.com/app/204300/Awesomenauts__the_2D_moba/)
 * [Battlerite](https://store.steampowered.com/app/504370/Battlerite/)
+* [Heavy Metal Machines](https://store.steampowered.com/app/331360/Heavy_Metal_Machines/)
 ### Other Gameplay
 * [Roller Champions](https://roller-champions.ubisoft.com/game/de-de/)
 * [KurtzPel](https://store.steampowered.com/app/844870/KurtzPel/)
 * [World Of Warplanes](https://worldofwarplanes.eu/de/)
-* [Heavy Metal Machines](https://store.steampowered.com/app/331360/Heavy_Metal_Machines/)
 * [Brawlhalla](https://store.steampowered.com/app/291550/Brawlhalla/)
 
 ## Have at least a few of us
