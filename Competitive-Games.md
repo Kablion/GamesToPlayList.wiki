@@ -19,6 +19,7 @@ They require skill rather than levelling up and grinding to get better stuff.
 * [KurtzPel](https://store.steampowered.com/app/844870/KurtzPel/)
 * [World Of Warplanes](https://worldofwarplanes.eu/de/)
 * [Brawlhalla](https://store.steampowered.com/app/291550/Brawlhalla/)
+* [Alien Swarm: Reactive Drop](https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/)
 
 ## Have at least a few of us
 * [Rocket League](https://store.steampowered.com/app/252950/Rocket_League/)
