@@ -9,12 +9,14 @@ They require skill rather than levelling up and grinding to get better stuff.
 * [Splitgate Arena Warfare](https://store.steampowered.com/app/677620/Splitgate_Arena_Warfare/)
 * [Brink](https://store.steampowered.com/app/22350/BRINK/)
 * [Quantum League](https://store.steampowered.com/app/651150/Quantum_League/)(not out yet)
+* [Shotgun Farmers](https://store.steampowered.com/app/604240/Shotgun_Farmers/)
 ### Other Gameplay
 * [Roller Champions](https://roller-champions.ubisoft.com/game/de-de/)
 * [Battlerite](https://store.steampowered.com/app/504370/Battlerite/)
 * [KurtzPel](https://store.steampowered.com/app/844870/KurtzPel/)
 * [World Of Warplanes](https://worldofwarplanes.eu/de/)
 * [Heavy Metal Machines](https://store.steampowered.com/app/331360/Heavy_Metal_Machines/)
+* [Brawlhalla](https://store.steampowered.com/app/291550/Brawlhalla/)
 
 ## Have at least a few of us
 * [Rocket League](https://store.steampowered.com/app/252950/Rocket_League/)
@@ -24,6 +26,9 @@ They require skill rather than levelling up and grinding to get better stuff.
 
 ## Cheap
 * [Muffled Warfare](https://store.steampowered.com/app/545180/Muffled_Warfare__Echolocation_Shooter/)
+* [Hyper Jam](https://store.steampowered.com/app/556050/Hyper_Jam/)
+* [Robot Roller-Derby Disco Dodgeball](https://store.steampowered.com/app/270450/Robot_RollerDerby_Disco_Dodgeball/)
 
 ## Expensive
+* [Trials Fusion](https://store.steampowered.com/app/245490/Trials_Fusion/)
 * [Street Fighter V](https://store.steampowered.com/app/310950/Street_Fighter_V/)
