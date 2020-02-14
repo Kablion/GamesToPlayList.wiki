@@ -17,6 +17,7 @@ They require skill rather than levelling up and grinding to get better stuff.
 * [Battlerite](https://store.steampowered.com/app/504370/Battlerite/)
 * [Heavy Metal Machines](https://store.steampowered.com/app/331360/Heavy_Metal_Machines/)
 * [Minion Masters](https://store.steampowered.com/app/489520/Minion_Masters/)
+* [League_of_Pixels](https://store.steampowered.com/app/1198760/League_of_Pixels__2D_MOBA/)
 ### Other Gameplay
 * [Roller Champions](https://roller-champions.ubisoft.com/game/de-de/)
 * [KurtzPel](https://store.steampowered.com/app/844870/KurtzPel/)
